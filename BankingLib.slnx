@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BankingLib.MSTestTest/BankingLib.MSTestTest.csproj" />
+  <Project Path="BankingLib.NUnitTest/BankingLib.NUnitTest.csproj" />
+  <Project Path="BankingLib.XUnitTest/BankingLib.XUnitTest.csproj" />
+  <Project Path="BankingLib/BankingLib.csproj" />
+</Solution>
