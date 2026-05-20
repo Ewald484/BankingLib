@@ -2,5 +2,5 @@
   <Project Path="BankingLib.MSTestTest/BankingLib.MSTestTest.csproj" />
   <Project Path="BankingLib.NUnitTest/BankingLib.NUnitTest.csproj" />
   <Project Path="BankingLib.XUnitTest/BankingLib.XUnitTest.csproj" />
-  <Project Path="BankingLib/BankingLib.csproj" />
+  <Project Path="BankingLib/BankingLib.csproj" Id="ec8cbbba-2974-4ed5-8617-0b56c5e98565" />
 </Solution>
